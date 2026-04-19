@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HarasQuest - 説明</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background: linear-gradient(135deg, #9cecfb, #65c7f7, #0052d4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #fff;
+
+      /* フェードイン */
+      opacity: 0;
+      animation: fadeIn 1.2s ease forwards;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      padding: 50px 80px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+      max-width: 800px;
+      text-align: center;
+      animation: fadeIn 1.8s ease forwards;
+    }
+
+    h1 {
+      font-size: 2.4em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.8em;
+      margin-bottom: 20px;
+    }
+
+    .note {
+      font-size: 0.9em;
+      opacity: 0.8;
+      margin-bottom: 30px;
+    }
+
+    button {
+      font-size: 1.2em;
+      color: #fff;
+      background: transparent;
+      border: 2px solid #fff;
+      border-radius: 30px;
+      padding: 10px 40px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #fff;
+      color: #0052d4;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>HarasQuest とは？</h1>
+
+    <p>
+      HarasQuest は、上司としての適切なコミュニケーションや<br>
+      ハラスメント防止の知識を “選択式シミュレーション” を通じて学べる体験アプリです。
+    </p>
+
+    <p>
+      プレイヤーは、職場で起こり得るさまざまな場面に直面し、<br>
+      どのような対応をすべきかを選択していきます。<br>
+      選択によって結果やフィードバックが変化し、<br>
+      より望ましい上司としての行動を理解することを目指します。
+    </p>
+
+    <p class="note">
+      ※ このシミュレーションは教育目的であり、特定の人物・団体とは関係ありません。<br>
+      ※ 本シミュレーションは教育を目的としており、提示する対応は一例です。<br>
+         実際の場面では状況や相手に応じた柔軟な対応が重要となります。<br>
+    </p>
+
+    <button onclick="location.href='select.html'">はじめる</button>
+  </div>
+</body>
+</html>

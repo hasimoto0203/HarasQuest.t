@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HarasQuest - 難易度選択</title>
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background: linear-gradient(135deg, #9cecfb, #65c7f7, #0052d4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      text-align: center;
+      background: rgba(255,255,255,0.1);
+      padding: 60px 100px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      width: 450px;
+    }
+    h2 { font-size: 2em; margin-bottom: 30px; }
+    .difficulty {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .difficulty button {
+      font-size: 1.2em;
+      color: #fff;
+      background: transparent;
+      border: 2px solid #fff;
+      border-radius: 30px;
+      padding: 12px 30px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .difficulty button:hover {
+      background: #fff;
+      color: #0052d4;
+      transform: scale(1.05);
+    }
+    .back-btn {
+      display: block;
+      margin: 40px auto 0;
+      background: transparent;
+      border: 1px solid #fff;
+      border-radius: 20px;
+      padding: 8px 20px;
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .back-btn:hover {
+      background: #fff;
+      color: #0052d4;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2 id="title">ハラスメント</h2>
+    <div class="difficulty">
+      <button onclick="goSimulation('easy')">簡単</button>
+      <button onclick="goSimulation('normal')">普通</button>
+      <button onclick="goSimulation('hard')">難しい</button>
+    </div>
+    <button class="back-btn" onclick="history.back()">戻る</button>
+  </div>
+
+  <script>
+    // URLパラメータで type を取得
+    const params = new URLSearchParams(window.location.search);
+    const type = params.get('type');
+
+    // タイトルに反映
+    const title = document.getElementById('title');
+    if(type === 'pawahara') title.textContent = 'パワハラ';
+    else if(type === 'aluhara') title.textContent = 'アルハラ';
+    else if(type === 'sekuhara') title.textContent = 'セクハラ';
+
+    function goSimulation(level) {
+      // type と level を URL パラメータとして simulation.html に渡す
+      location.href = `simulation.html?type=${type}&level=${level}`;
+    }
+  </script>
+</body>
+</html>

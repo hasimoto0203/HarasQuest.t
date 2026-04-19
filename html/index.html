@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HarasQuest</title>
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background: linear-gradient(135deg, #9cecfb, #65c7f7, #0052d4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 80px 120px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+      backdrop-filter: blur(8px);
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #fff;
+      margin-bottom: 50px;
+      letter-spacing: 2px;
+    }
+
+    button {
+      font-size: 1.2em;
+      color: #fff;
+      background: transparent;
+      border: 2px solid #fff;
+      border-radius: 30px;
+      padding: 12px 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: #fff;
+      color: #0052d4;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>HarasQuest</h1>
+    <button onclick="location.href='select.html'">スタート</button>
+  </div>
+<meta charset="UTF-8">
+<title>HarasQuest</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        width: 100vw;
+        height: 100vh;
+
+        /* PC向けに綺麗に表示 */
+        background: #000 url("Image_20251208_115104_171.png") no-repeat center center;
+        background-size: contain; /* 画像全体が見える */
+        
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+    /* next 表示 */
+    .next {
+        position: absolute;
+        bottom: 8%; /* PC画面でバランスが良い位置 */
+        font-size: 2.8rem;
+        color: white;
+        font-family: "Helvetica", "Arial", sans-serif;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+        animation: blink 1.2s infinite;
+    }
+
+    @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+    }
+</style>
+
+<script>
+    document.addEventListener("click", () => {
+        window.location.href = "intro.html";
+    });
+</script>
+
+</head>
+
+<body>
+    <div class="next">next</div>
+</body>
+</html>

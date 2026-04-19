@@ -1,0 +1,119 @@
+/* ===== 全体設定 ===== */
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+
+  /* 背景を画像に変更 */
+  background-image: url("images/モダンなオフィス空間.png");
+  background-size: cover;          /* 画面いっぱいに表示 */
+  background-position: center;     /* 中央に配置 */
+  background-repeat: no-repeat;    /* 繰り返しなし */
+  background-attachment: fixed;    /* スクロールしても固定 */
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  color: #fff;
+}
+
+/* ===== メインコンテナ ===== */
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.08); /* 背景を少し透かす */
+  padding: 80px 120px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  width: 550px;
+}
+
+/* ===== タイトル文字 ===== */
+h1, h2 {
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== 通常ボタン ===== */
+button {
+  font-size: 1.6em;
+  color: #fff;
+  background: transparent;
+  border: 3px solid #fff;
+  border-radius: 40px;
+  padding: 20px 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #fff;
+  color: #0052d4;
+  transform: scale(1.05);
+}
+
+/* ===== 縦に並ぶメニュー用 ===== */
+.menu button {
+  display: block;
+  width: 250px;
+  margin: 20px auto;
+}
+
+/* ===== 横に並ぶ難易度ボタン用 ===== */
+.difficulty {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+/* ===== 説明エリア ===== */
+.description {
+  margin-top: 40px;
+  font-size: 1.3em;
+  line-height: 1.8em;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 25px;
+  border-radius: 10px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  min-height: 100px;
+  color: #fff;
+}
+
+.description.visible {
+  opacity: 1;
+}
+
+/* ===== 戻るボタン ===== */
+.back-btn {
+  display: block;
+  margin: 50px auto 0;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 30px;
+  padding: 15px 40px;
+  font-size: 1.4em;
+  color: #fff;
+}
+
+.back-btn:hover {
+  background: #fff;
+  color: #0052d4;
+}
+
+/* ===== スクロールバー（オプション） ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.6);
+}

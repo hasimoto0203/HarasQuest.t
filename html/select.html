@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HarasQuest - 選択画面</title>
+<style>
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background: linear-gradient(135deg, #9cecfb, #65c7f7, #0052d4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    opacity:0;
+    animation: fadeIn 1.2s ease forwards;
+    transition: opacity 0.8s ease;
+  }
+  .fade-out {opacity:0 !important;}
+  @keyframes fadeIn{to{opacity:1;}}
+
+  .container{
+    text-align:center;
+    background: rgba(255,255,255,0.1);
+    padding:60px 100px;
+    border-radius:20px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.2);
+    backdrop-filter: blur(8px);
+    color:#fff;
+    width:400px;
+  }
+  h2{font-size:2em;margin-bottom:40px;}
+  .menu button{
+    display:block;
+    width:200px;
+    margin:15px auto;
+    padding:12px 0;
+    font-size:1.2em;
+    color:#fff;
+    background:transparent;
+    border:2px solid #fff;
+    border-radius:30px;
+    cursor:pointer;
+    transition:all 0.3s ease;
+  }
+  .menu button:hover{background:#fff;color:#0052d4;transform:scale(1.05);}
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>選択画面</h2>
+  <div class="menu">
+    <button onclick="goNext('level.html?type=aluhara')">アルハラ</button>
+    <button onclick="goNext('level.html?type=pawahara')">パワハラ</button>
+    <button onclick="goNext('level.html?type=sekuhara')">セクハラ</button>
+    <button onclick="goNext('index.html')">戻る</button>
+  </div>
+</div>
+<script>
+  function goNext(url){
+    document.body.classList.add('fade-out');
+    setTimeout(()=>{location.href=url},700);
+  }
+</script>
+</body>
+</html>
